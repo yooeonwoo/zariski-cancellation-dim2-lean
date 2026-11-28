@@ -29,10 +29,13 @@ For every field $k$ (of any characteristic, including finite and imperfect field
 finitely generated $k$-algebra $B$, if $k[x, y][X] \cong_k B[X]$ as $k$-algebras then
 $k[x, y] \cong_k B$ as $k$-algebras.
 
-This theorem was proved in characteristic $0$ by Fujita (1979) and Miyanishi–Sugie (1980), and
-extended to arbitrary fields (including positive characteristic and imperfect fields) by Russell
-(1981). By contrast, Zariski cancellation fails in higher dimensions: in positive characteristic
-for $n \ge 3$ (Gupta 2014) and over $\mathbb{C}$ in dimension $4$ (OpenAI 2026).
+This theorem was proved in characteristic $0$ by Fujita (1979) and Miyanishi–Sugie (1980),
+extended to perfect fields of positive characteristic by Russell (1981), and established over
+arbitrary (including imperfect) fields by Bhatwadekar and Gupta (2015). Our algebraic proof via
+exponential maps and homogenization adapts Derksen–Hadas–Makar-Limanov (2001) and
+Crachiola–Makar-Limanov (2005, 2008). By contrast, Zariski cancellation fails in higher
+dimensions: in positive characteristic for $n \ge 3$ (Gupta 2014) and over $\mathbb{C}$ in
+dimension $4$ (OpenAI 2026).
 
 This file states `zariski_cancellation_problem.variants.dim_two` and its supporting definition
 `IsCancellative` from `google-deepmind/formal-conjectures`
@@ -48,6 +51,13 @@ with the identical type (following `PALOMAR-2026-11-06-000008` and `PALOMAR-2026
 - M. Miyanishi, T. Sugie, *Affine surfaces containing cylinderlike open sets*, J. Math. Kyoto
   Univ. **20** (1980), 11–42.
 - P. Russell, *On affine-ruled rational surfaces*, Math. Ann. **255** (1981), 287–302.
+- H. Derksen, O. Hadas, L. Makar-Limanov, *Newton polytopes of invariants of additive group
+  actions*, J. Pure Appl. Algebra **156** (2001), 187–197.
+- A. Crachiola, L. Makar-Limanov, *On the rigidity of small domains*, J. Algebra **284** (2005),
+  1–12; *An algebraic proof of a cancellation theorem for surfaces*, J. Algebra **320** (2008),
+  3113–3116.
+- S. M. Bhatwadekar, N. Gupta, *A note on the cancellation property of $k[X, Y]$*, J. Algebra
+  Appl. **14** (2015), 1540007, https://doi.org/10.1142/S0219498815400071.
 - N. Gupta, *The Zariski Cancellation Problem and related problems in Affine Algebraic Geometry*,
   arXiv:2208.14736 (2022).
 -/

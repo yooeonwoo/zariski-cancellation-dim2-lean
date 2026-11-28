@@ -4,7 +4,7 @@ A complete, sorry-free Lean 4 / Mathlib formalization proving the **two-dimensio
 
 > For every field $k$ and every finitely generated $k$-algebra $B$, if $k[x, y][X] \cong_k B[X]$ as $k$-algebras, then $k[x, y] \cong_k B$ as $k$-algebras.
 
-This theorem was proved in characteristic $0$ by Fujita (1979) and Miyanishi–Sugie (1980), and extended to arbitrary fields (including positive characteristic and imperfect fields) by Russell (1981).
+This theorem was proved in characteristic $0$ by Fujita (1979) and Miyanishi–Sugie (1980), extended to perfect fields of positive characteristic by Russell (1981), and established over arbitrary (including imperfect) fields by Bhatwadekar and Gupta (2015). Our algebraic proof via exponential maps ($\mathbb{G}_a$-actions) and homogenization adapts Derksen–Hadas–Makar-Limanov (2001) and Crachiola–Makar-Limanov (2005, 2008).
 
 > **Scope:** This repository proves **only the two-dimensional case** (`Arxiv.«2208.14736».zariski_cancellation_problem.variants.dim_two`). Higher-dimensional Zariski cancellation is false in positive characteristic for $n \ge 3$ (Gupta 2014) and over $\mathbb{C}$ in dimension $4$ (OpenAI 2026).
 

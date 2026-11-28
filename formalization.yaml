@@ -13,9 +13,12 @@ project:
     the fixed ring with k[t], applying weighted homogenization on the cylinder B[X] ≃ k[x, y, z]
     to obtain a nontrivial exponential map on B, verifying the prime-fiber condition over
     arbitrary/imperfect fields via base change to AlgebraicClosure k and an AdjoinRoot retraction,
-    and concluding B ≃ₐ[k] k[x, y]. This repository proves only the two-dimensional case (Fujita 1979,
-    Miyanishi–Sugie 1980, Russell 1981) and does not alter higher-dimensional counterexamples
-    (n >= 3 in positive characteristic by Gupta 2014; n = 4 over C by OpenAI 2026).
+    and concluding B ≃ₐ[k] k[x, y]. This repository proves only the two-dimensional case
+    (Fujita 1979 and Miyanishi–Sugie 1980 in char 0; Russell 1981 over perfect fields;
+    Bhatwadekar–Gupta 2015 over arbitrary/imperfect fields, via the exponential-map and
+    homogenization approach of Derksen–Hadas–Makar-Limanov 2001 and Crachiola–Makar-Limanov
+    2005/2008) and does not alter higher-dimensional counterexamples (n >= 3 in positive
+    characteristic by Gupta 2014; n = 4 over C by OpenAI 2026).
   authors:
     - name: "Eonwoo Yoo"
       github: "yooeonwoo"
@@ -29,15 +32,69 @@ classification:
   msc2020: ["14R10", "13B25", "13A50"]
 
 sources:
+  - title: "A note on the cancellation property of k[X, Y]"
+    authors:
+      - "Shrikant M. Bhatwadekar"
+      - "Neena Gupta"
+    id: "doi:10.1142/S0219498815400071"
+    type: "paper"
+    location: "https://doi.org/10.1142/S0219498815400071"
+    relationship: "adapts"
+    note: >-
+      Establishes two-dimensional Zariski cancellation over arbitrary fields, including
+      imperfect fields of positive characteristic, which is the exact general statement
+      formalized in this repository.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "Newton polytopes of invariants of additive group actions"
+    authors:
+      - "Harm Derksen"
+      - "Ofer Hadas"
+      - "Leonid Makar-Limanov"
+    id: "doi:10.1016/S0022-4049(99)00154-1"
+    type: "paper"
+    location: "https://doi.org/10.1016/S0022-4049(99)00154-1"
+    relationship: "adapts"
+    note: >-
+      Introduces weighted homogenization techniques for additive group actions (exponential
+      maps) on polynomial rings, adapted in ExpMap.exists_homogenization.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "On the rigidity of small domains"
+    authors:
+      - "Anthony J. Crachiola"
+      - "Leonid G. Makar-Limanov"
+    id: "doi:10.1016/j.jalgebra.2004.09.020"
+    type: "paper"
+    location: "https://doi.org/10.1016/j.jalgebra.2004.09.020"
+    relationship: "adapts"
+    note: >-
+      Develops the exponential-map (higher derivation / G_a-action) homogenization and
+      cancellation framework in arbitrary characteristic adapted in this formalization.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "An algebraic proof of a cancellation theorem for surfaces"
+    authors:
+      - "Anthony J. Crachiola"
+      - "Leonid G. Makar-Limanov"
+    id: "doi:10.1016/j.jalgebra.2008.06.036"
+    type: "paper"
+    location: "https://doi.org/10.1016/j.jalgebra.2008.06.036"
+    relationship: "adapts"
+    note: >-
+      Gives a direct algebraic proof of two-dimensional cancellation via exponential maps,
+      local slices, and homogenization, whose structure our Lean proof adapts.
+    license: "unknown"
+    author_endorsement: "not-contacted"
   - title: "On Zariski problem"
     authors:
       - "Takao Fujita"
     id: "doi:10.3792/pjaa.55.106"
     type: "paper"
     location: "https://doi.org/10.3792/pjaa.55.106"
-    relationship: "adapts"
+    relationship: "background"
     note: >-
-      Proves the two-dimensional Zariski cancellation theorem in characteristic zero.
+      First proves the two-dimensional Zariski cancellation theorem in characteristic zero.
     license: "unknown"
     author_endorsement: "not-contacted"
   - title: "Affine surfaces containing cylinderlike open sets"
@@ -47,10 +104,10 @@ sources:
     id: "doi:10.1215/kjm/1250522319"
     type: "paper"
     location: "https://doi.org/10.1215/kjm/1250522319"
-    relationship: "adapts"
+    relationship: "background"
     note: >-
-      Proves the two-dimensional Zariski cancellation theorem in characteristic zero via
-      affine-ruled surfaces.
+      Independently proves the two-dimensional Zariski cancellation theorem in characteristic
+      zero via affine-ruled surfaces.
     license: "unknown"
     author_endorsement: "not-contacted"
   - title: "On affine-ruled rational surfaces"
@@ -59,10 +116,10 @@ sources:
     id: "doi:10.1007/BF01450704"
     type: "paper"
     location: "https://doi.org/10.1007/BF01450704"
-    relationship: "adapts"
+    relationship: "background"
     note: >-
-      Extends two-dimensional Zariski cancellation to arbitrary fields, including positive
-      characteristic and imperfect fields.
+      Extends two-dimensional Zariski cancellation to perfect fields of positive
+      characteristic.
     license: "unknown"
     author_endorsement: "not-contacted"
   - title: "The Zariski Cancellation Problem and related problems in Affine Algebraic Geometry"
@@ -73,8 +130,9 @@ sources:
     location: "https://arxiv.org/abs/2208.14736"
     relationship: "background"
     note: >-
-      Survey of the Zariski cancellation problem across dimensions and characteristics; source
-      reference for FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean.
+      Survey of the Zariski cancellation problem across dimensions and characteristics (§2
+      summarizes the arbitrary-field two-dimensional theorem); source reference for
+      FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean.
     license: "unknown"
     author_endorsement: "not-contacted"
 
@@ -154,7 +212,7 @@ review:
 alignment:
   namespace: "ZariskiCancellation"
   statements:
-    - source: "Fujita (1979) / Miyanishi–Sugie (1980) / Russell (1981) / FormalConjectures Arxiv/2208.14736/ZariskiCancellation.lean"
+    - source: "Bhatwadekar–Gupta (2015) / FormalConjectures Arxiv/2208.14736/ZariskiCancellation.lean"
       lean: "ZariskiCancellation.zariski_cancellation_problem.variants.dim_two"
       module: "Solution"
       status: "proved"
