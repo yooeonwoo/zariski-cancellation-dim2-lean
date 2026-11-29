@@ -1,5 +1,7 @@
 # Zariski Cancellation Problem in Dimension Two (Lean 4)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642377.svg)](https://doi.org/10.5281/zenodo.24642377)
+
 A complete, sorry-free Lean 4 / Mathlib formalization proving the **two-dimensional Zariski cancellation theorem over an arbitrary field $k$** (any characteristic, including finite and imperfect fields):
 
 > For every field $k$ and every finitely generated $k$-algebra $B$, if $k[x, y][X] \cong_k B[X]$ as $k$-algebras, then $k[x, y] \cong_k B$ as $k$-algebras.
