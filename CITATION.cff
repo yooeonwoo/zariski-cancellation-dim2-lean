@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Zariski Cancellation Problem in Dimension Two over an Arbitrary Field in Lean 4"
+authors:
+  - family-names: "Yoo"
+    given-names: "Eonwoo"
+    orcid: "https://orcid.org/0009-0007-9145-8904"
+repository-code: "https://github.com/yooeonwoo/zariski-cancellation-dim2-lean"
+url: "https://github.com/yooeonwoo/zariski-cancellation-dim2-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-29"
+identifiers:
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000065&version=1"
+    description: "Palomar registry record PALOMAR-2026-11-28-000065 (version 1)"
+abstract: >-
+  A complete, sorry-free Lean 4 / Mathlib formalization proving the
+  two-dimensional Zariski cancellation theorem over an arbitrary field k (any
+  characteristic, including finite and imperfect fields): for every finitely
+  generated k-algebra B with k[x, y][X] ≃ₐ[k] B[X], one has k[x, y] ≃ₐ[k] B.
+  This matches Arxiv.«2208.14736».zariski_cancellation_problem.variants.dim_two
+  from google-deepmind/formal-conjectures verbatim. The proof works directly via
+  exponential maps (G_a-actions) in arbitrary characteristic: constructing local
+  slices and identifying the fixed ring with k[t], applying weighted
+  homogenization on the cylinder B[X] ≃ k[x, y, z] to obtain a nontrivial
+  exponential map on B, verifying the prime-fiber condition over
+  arbitrary/imperfect fields via base change to AlgebraicClosure k and an
+  AdjoinRoot retraction, and concluding B ≃ₐ[k] k[x, y]. This repository proves
+  only the two-dimensional case (Fujita 1979 and Miyanishi–Sugie 1980 in char 0;
+  Russell 1981 over perfect fields; Bhatwadekar–Gupta 2015 over
+  arbitrary/imperfect fields, via the exponential-map and homogenization
+  approach of Derksen–Hadas–Makar-Limanov 2001 and Crachiola–Makar-Limanov
+  2005/2008) and does not alter higher-dimensional counterexamples (n >= 3 in
+  positive characteristic by Gupta 2014; n = 4 over C by OpenAI 2026).
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "formalized mathematics"
+  - "Zariski cancellation problem"
+  - "affine algebraic geometry"
